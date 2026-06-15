@@ -178,7 +178,11 @@ Test suite covers:
 | **Analytics** | 4-tab view: Health gauge, charts, budgets, anomalies & insights |
 | **Profile** | Avatar customization, theme toggle, biometric lock, data export |
 
-> 💡 **Tip:** Add screenshots of your app here! Take screenshots from your running app and add them in a `screenshots/` folder.
+<p align="center">
+  <img src="./screenshots/dashboard.png" width="35%" alt="Dashboard Screen" />
+</p>
+
+
 
 ---
 
