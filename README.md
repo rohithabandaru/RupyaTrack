@@ -179,12 +179,14 @@ Test suite covers:
 | **Profile** | Avatar customization, theme toggle, biometric lock, data export |
 
 <p align="center">
-  <img src="./screenshots/dashboard.png" width="35%" alt="Dashboard Screen" />
+  <img src="./screenshots/dashboard.jpg" width="30%" alt="Dashboard Screen" />
+  <img src="./screenshots/dashboard-ledger.jpg" width="30%" alt="Dashboard Ledger" />
+  <img src="./screenshots/analytics-home.jpg" width="30%" alt="Analytics Home" />
 </p>
-
-
-
----
+<p align="center">
+  <img src="./screenshots/analytics-budget.jpg" width="30%" alt="Analytics Budget" />
+  <img src="./screenshots/profile.jpg" width="30%" alt="Profile Settings" />
+</p>---
 
 ## 🏗️ What Makes This Different
 
